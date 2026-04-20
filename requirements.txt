@@ -1,0 +1,11 @@
+# BLE Presence Detection System
+#
+# Core dependencies
+bleak>=0.22.0           # Real BLE scanning (not needed in simulation mode)
+python-dotenv>=1.0.0    # Environment variable loading
+requests>=2.31.0        # HTTP client for sending check-in requests
+
+# Mock backend (simulation mode only)
+fastapi>=0.109.0        # Async web framework for mock API
+uvicorn>=0.27.0         # ASGI server for FastAPI
+pydantic>=2.5.0         # Request validation
